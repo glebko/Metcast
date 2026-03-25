@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="metcast.client/metcast.client.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="Metcast.Server/Metcast.Server.csproj" />
+</Solution>
