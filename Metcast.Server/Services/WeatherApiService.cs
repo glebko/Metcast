@@ -19,9 +19,9 @@ namespace Metcast.Server.Services
                 var forecast = await _httpClient.GetFromJsonAsync<WeatherApiForecast>(requestString);
                 return forecast;
             }
-            catch (Exception ex)
+            catch (Exception)
             {
-                throw ex;
+                throw;
             }
         }
     }
